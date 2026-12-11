@@ -1,0 +1,12 @@
+[BGM 출처 기록]
+
+대상: floor2.ogg, floor3.ogg, floor4.ogg, floor5.ogg, floor5_v2.ogg, boss.ogg
+
+제작 방식: 코드로 직접 합성 (Claude / Anthropic 이 작성한 C# 합성 프로그램).
+- 사인파, 삼각파, 사각파, 노이즈 등 기본 파형에서 모든 소리를 직접 만들었습니다.
+- 외부 샘플, 외부 음원, 다른 곡의 멜로디·녹음을 사용하지 않았습니다.
+- 작곡(멜로디, 코드 진행, 편곡)도 같은 도구가 새로 작성했습니다.
+- 생성 프로그램: synth/SlimeSynth.cs (프로젝트 폴더에 보관)
+- 변환: WAV -> OGG Vorbis 128kbps (ffmpeg)
+
+제작일: 2026-10-02
